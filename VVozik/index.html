@@ -1,0 +1,749 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Vvozik - выкуп и доставка товаров из-за рубежа</title>
+    <meta
+      name="description"
+      content="Выкуп, доставка, подписки и личный кабинет для заказов из-за рубежа."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <div class="ambient ambient-one"></div>
+      <div class="ambient ambient-two"></div>
+
+      <header class="site-header" id="top">
+        <div class="container header-inner">
+          <a class="brand" href="#hero" aria-label="На главный экран">
+            <span class="brand-mark"></span>
+            <span class="brand-text">Vvozik</span>
+          </a>
+
+          <nav class="nav" aria-label="Основная навигация">
+            <a href="#about">О нас</a>
+            <a href="#process">Как это работает</a>
+            <a href="#logistics">Логистика</a>
+            <a href="#cabinet">Личный кабинет</a>
+            <a href="#faq">FAQ</a>
+            <a href="#contacts">Контакты</a>
+          </nav>
+
+          <div class="header-actions">
+            <a class="button button-secondary button-header-secondary" href="/account">
+              Личный кабинет
+            </a>
+            <a class="button button-primary button-header" href="#contacts">
+              Оформить заказ
+            </a>
+          </div>
+
+          <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-menu">
+            Меню
+          </button>
+        </div>
+
+        <div class="mobile-menu" id="mobile-menu">
+          <a href="#about">О нас</a>
+          <a href="#process">Как это работает</a>
+          <a href="#logistics">Логистика</a>
+          <a href="#cabinet">Личный кабинет</a>
+          <a href="#faq">FAQ</a>
+          <a href="#contacts">Контакты</a>
+          <a href="/login">Войти</a>
+          <a class="button button-primary" href="#contacts">Оформить заказ</a>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero section" id="hero">
+          <div class="container hero-grid">
+            <div class="hero-copy" data-reveal>
+              <span class="eyebrow">Сервис выкупа и доставки из-за рубежа</span>
+              <h1>Доставка товаров со всего мира</h1>
+              <p class="lead">
+                Выкуп, доставка и сопровождение заказа под ключ. Мы берем на
+                себя зарубежную оплату, логистику, коммуникацию и при
+                необходимости дополнительную проверку товара, чтобы вы получили
+                заказ спокойно и без лишних рисков.
+              </p>
+
+              <div class="hero-actions">
+                <a class="button button-primary" href="#contacts">Оформить заказ</a>
+                <a class="button button-secondary" href="#process">Как это работает</a>
+              </div>
+
+              <ul class="trust-strip">
+                <li>Возможность проверки товара перед отправкой</li>
+                <li>Полная прозрачность на всех этапах</li>
+                <li>Поддержка в мессенджере</li>
+              </ul>
+            </div>
+
+            <div class="hero-visual" data-reveal>
+              <div class="hero-card hero-card-main">
+                <span class="pill">Под ключ</span>
+                <h2>Один сервис на весь маршрут</h2>
+                <p>От ссылки на товар до доставки в ваши руки.</p>
+              </div>
+
+              <div class="hero-card hero-card-floating top">
+                <strong>Выкуп</strong>
+                <span>Зарубежные магазины и маркетплейсы</span>
+              </div>
+
+              <div class="hero-card hero-card-floating middle">
+                <strong>Проверка</strong>
+                <span>Комплектация, состояние и проверка по запросу для подходящих категорий</span>
+              </div>
+
+              <div class="hero-card hero-card-floating bottom">
+                <strong>Доставка</strong>
+                <span>Маршрут, упаковка, выдача или финальная отправка</span>
+              </div>
+
+              <div class="hero-orbit"></div>
+            </div>
+          </div>
+        </section>
+
+        <section class="about section" id="about">
+          <div class="container">
+            <div class="section-head" data-reveal>
+              <span class="eyebrow">О нас</span>
+              <h2>Сервис, которому можно доверить покупку и доставку</h2>
+              <p>
+                Мы сопровождаем заказ от момента выкупа до вручения. Помогаем
+                оформить покупку, подбираем маршрут доставки и при необходимости
+                подключаем дополнительную проверку товара перед отправкой.
+              </p>
+            </div>
+
+            <div class="feature-grid">
+              <article class="feature-card" data-reveal>
+                <div class="feature-icon">01</div>
+                <h3>Возможность проверки товара</h3>
+                <p>
+                  Для подходящих категорий можно подключить дополнительную
+                  проверку комплектации, состояния и видимых признаков
+                  оригинальности перед отправкой.
+                </p>
+              </article>
+
+              <article class="feature-card" data-reveal>
+                <div class="feature-icon">02</div>
+                <h3>Прозрачная коммуникация</h3>
+                <p>
+                  Вы понимаете, что происходит с заказом на каждом этапе: от
+                  расчета до передачи в доставку.
+                </p>
+              </article>
+
+              <article class="feature-card" data-reveal>
+                <div class="feature-icon">03</div>
+                <h3>Бережная логистика</h3>
+                <p>
+                  Подбираем маршрут и упаковку так, чтобы товар дошел безопасно и
+                  в разумный срок.
+                </p>
+              </article>
+
+              <article class="feature-card" data-reveal>
+                <div class="feature-icon">04</div>
+                <h3>Сопровождение под ключ</h3>
+                <p>
+                  Не нужно разбираться в посредниках, зарубежной оплате и
+                  доставке. Мы ведем процесс целиком.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="process section" id="process">
+          <div class="container">
+            <div class="section-head" data-reveal>
+              <span class="eyebrow">Как это работает</span>
+              <h2>Три сценария заказа под разные задачи</h2>
+              <p>
+                Вместо одного универсального сценария мы используем разные
+                потоки для маркетплейсов с предсказуемой ценой, обычных покупок
+                и цифровых услуг.
+              </p>
+            </div>
+
+            <div class="steps-grid">
+              <article class="step-card" data-reveal>
+                <span class="step-number">01</span>
+                <h3>Маркетплейсы с понятной ценой</h3>
+                <p>
+                  Для некоторых маркетплейсов мы ведем заказ по фиксированной
+                  логике расчета: вы видите понятную цену на старте, и она не
+                  меняется без отдельного подтверждения.
+                </p>
+              </article>
+
+              <article class="step-card" data-reveal>
+                <span class="step-number">02</span>
+                <h3>Любой товар из-за рубежа</h3>
+                <p>
+                  Для физических товаров мы считаем заказ, согласуем выкуп,
+                  маршрут, сроки и дополнительные услуги, после чего проводим
+                  отправку по стандартному процессу.
+                </p>
+              </article>
+
+              <article class="step-card" data-reveal>
+                <span class="step-number">03</span>
+                <h3>Подписки и цифровые товары</h3>
+                <p>
+                  Для подписок, ключей, gift card и других цифровых покупок не
+                  нужны доставка и логистика: мы собираем данные для активации и
+                  возвращаемся с подтверждением по вашему сценарию.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="logistics section" id="logistics">
+          <div class="container logistics-grid">
+            <div class="logistics-copy" data-reveal>
+              <span class="eyebrow">Логистика</span>
+              <h2>Маршруты, сроки и контроль на каждом этапе</h2>
+              <p>
+                Работаем с популярными зарубежными направлениями и подбираем
+                маршрут в зависимости от категории товара, сроков и бюджета.
+              </p>
+
+              <div class="metric-grid">
+                <article class="metric-card">
+                  <span>Магазины</span>
+                  <strong>Sneaker-маркетплейсы, fashion-ритейл, товары из Китая и другие площадки</strong>
+                </article>
+
+                <article class="metric-card">
+                  <span>Средний срок</span>
+                  <strong>8-18 дней</strong>
+                </article>
+
+                <article class="metric-card">
+                  <span>Контроль</span>
+                  <strong>Выкуп, приемка, упаковка, отправка, выдача</strong>
+                </article>
+              </div>
+            </div>
+
+            <div class="route-board" data-reveal>
+              <div class="route-line"></div>
+              <div class="route-node node-shop">
+                <span>01</span>
+                <strong>Магазин</strong>
+              </div>
+              <div class="route-node node-warehouse">
+                <span>02</span>
+                <strong>Склад приемки</strong>
+              </div>
+              <div class="route-node node-check">
+                <span>03</span>
+                <strong>Проверка</strong>
+              </div>
+              <div class="route-node node-global">
+                <span>04</span>
+                <strong>Маршрут</strong>
+              </div>
+              <div class="route-node node-client">
+                <span>05</span>
+                <strong>Получение</strong>
+              </div>
+              <div class="route-caption">
+                Маршрут собирается вокруг одной цели: предсказуемо провести заказ
+                через выкуп, проверку и доставку.
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="cabinet section" id="cabinet">
+          <div class="container">
+            <div class="section-head" data-reveal>
+              <span class="eyebrow">Личный кабинет</span>
+              <h2>Статусы заказов, подписки и документы в одном месте</h2>
+              <p>
+                В кабинете клиент видит активные и завершенные заказы, управляет
+                подписками, получает чеки на email и держит под рукой историю
+                оформлений.
+              </p>
+            </div>
+
+            <div class="account-grid">
+              <article class="feature-card" data-reveal>
+                <div class="feature-icon">01</div>
+                <h3>Отслеживание заказов</h3>
+                <p>
+                  Актуальные статусы, история заказов и понятная лента изменений
+                  по каждому выкупу или доставке.
+                </p>
+              </article>
+
+              <article class="feature-card" data-reveal>
+                <div class="feature-icon">02</div>
+                <h3>Подписки под контролем</h3>
+                <p>
+                  Управление цифровыми сервисами из одного интерфейса, включая
+                  обязательную кнопку отмены подписки.
+                </p>
+              </article>
+
+              <article class="feature-card" data-reveal>
+                <div class="feature-icon">03</div>
+                <h3>Чеки и история оформлений</h3>
+                <p>
+                  Все подтверждения, статусы и базовая история действий собраны
+                  в одном месте без лишних переписок.
+                </p>
+              </article>
+            </div>
+
+            <div class="cabinet-actions" data-reveal>
+              <a class="button button-secondary" href="/register">Создать аккаунт</a>
+              <a class="button button-primary" href="/account">Открыть кабинет</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="cta-band section">
+          <div class="container cta-band-inner" data-reveal>
+            <div>
+              <span class="eyebrow">Быстрый расчет</span>
+              <h2>Готовы рассчитать ваш заказ?</h2>
+              <p>
+                Отправьте ссылку на товар. Поможем с выкупом, проверкой и
+                доставкой без лишних шагов.
+              </p>
+            </div>
+
+            <a class="button button-primary" href="#contacts">Оформить заказ</a>
+          </div>
+        </section>
+
+        <section class="faq section" id="faq">
+          <div class="container">
+            <div class="section-head" data-reveal>
+              <span class="eyebrow">FAQ</span>
+              <h2>Ответы на частые вопросы</h2>
+              <p>
+                Собрали основные вопросы, которые помогают снять тревожность до
+                оформления заказа.
+              </p>
+            </div>
+
+            <div class="faq-list" data-reveal>
+              <article class="faq-item">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  Какие товары можно заказать?
+                </button>
+                <div class="faq-content">
+                  <p>
+                    Большинство категорий товаров из зарубежных магазинов и
+                    маркетплейсов, если они не ограничены правилами перевозки и
+                    законодательством.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  Сколько занимает доставка?
+                </button>
+                <div class="faq-content">
+                  <p>
+                    Срок зависит от страны отправления, категории товара и
+                    выбранного маршрута. В среднем доставка занимает 8-18 дней.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  Можно ли объединить несколько товаров?
+                </button>
+                <div class="faq-content">
+                  <p>
+                    Да. При необходимости мы можем консолидировать несколько
+                    позиций в одну отправку, если это подходит по срокам и
+                    условиям перевозки.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  Как я узнаю статус заказа?
+                </button>
+                <div class="faq-content">
+                  <p>
+                    Мы держим связь по ключевым этапам и сообщаем о статусе
+                    заказа в согласованном канале связи.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  Какой курс?
+                </button>
+                <div class="faq-content">
+                  <p>
+                    В авторасчете используется ориентировочный курс сервиса.
+                    Финальная сумма обязательно подтверждается перед оплатой.
+                  </p>
+                </div>
+              </article>
+
+              <article class="faq-item">
+                <button class="faq-trigger" type="button" aria-expanded="false">
+                  Как быстро вы обрабатываете заказ?
+                </button>
+                <div class="faq-content">
+                  <p>
+                    Все заказы принимаются и оформляются в работу максимум за 24
+                    часа.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="contacts section" id="contacts">
+          <div class="container contacts-grid">
+            <div class="contact-panel" data-reveal>
+              <span class="eyebrow">Оформление заказа</span>
+              <h2>Выберите сценарий и оформите заявку без путаницы</h2>
+              <p>
+                Для физического товара работает расчет и доставка. Для подписки
+                и другого цифрового товара форма сразу собирает нужные данные
+                для активации, продления или передачи доступа.
+              </p>
+
+              <div class="contact-list">
+                <a class="contact-card" href="https://t.me/vvozik_support" target="_blank" rel="noreferrer">
+                  <span>Telegram</span>
+                  <strong>@vvozik_support</strong>
+                </a>
+
+                <a class="contact-card" href="/account" rel="noreferrer">
+                  <span>Max</span>
+                  <strong>ID для связи добавляется после регистрации</strong>
+                </a>
+
+                <a class="contact-card" href="mailto:billing@vvozik.ru">
+                  <span>Email для чеков</span>
+                  <strong>billing@vvozik.ru</strong>
+                </a>
+              </div>
+            </div>
+
+            <form class="contact-form" data-reveal>
+              <input type="hidden" name="request-type" id="request-type" value="physical" />
+              <section class="order-step">
+                <div class="form-step-head">
+                  <span class="step-chip">Шаг 1</span>
+                  <div>
+                    <h3 data-step-one-title>Рассчитайте стоимость заказа</h3>
+                    <p data-step-one-copy>
+                      Укажите магазин, товар, валюту, ссылку и цену. После
+                      расчета откроется оформление заявки.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="order-tabs" role="tablist" aria-label="Тип заказа">
+                  <button
+                    class="order-tab is-active"
+                    type="button"
+                    role="tab"
+                    aria-selected="true"
+                    data-request-type="physical"
+                  >
+                    Физический товар
+                  </button>
+                  <button
+                    class="order-tab"
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    data-request-type="subscription"
+                  >
+                    Подписка
+                  </button>
+                  <button
+                    class="order-tab"
+                    type="button"
+                    role="tab"
+                    aria-selected="false"
+                    data-request-type="digital"
+                  >
+                    Цифровой товар
+                  </button>
+                </div>
+
+                <div class="currency-selector" role="radiogroup" aria-label="Валюта товара">
+                  <label class="currency-option">
+                    <input type="radio" name="currency" value="cny" checked />
+                    <span class="currency-card">
+                      <strong>¥</strong>
+                      <span>Юань</span>
+                    </span>
+                  </label>
+
+                  <label class="currency-option">
+                    <input type="radio" name="currency" value="usd" />
+                    <span class="currency-card">
+                      <strong>$</strong>
+                      <span>Доллар</span>
+                    </span>
+                  </label>
+
+                  <label class="currency-option">
+                    <input type="radio" name="currency" value="eur" />
+                    <span class="currency-card">
+                      <strong>€</strong>
+                      <span>Евро</span>
+                    </span>
+                  </label>
+
+                  <label class="currency-option">
+                    <input type="radio" name="currency" value="other" />
+                    <span class="currency-card">
+                      <strong>¤</strong>
+                      <span>Другое</span>
+                    </span>
+                  </label>
+                </div>
+
+                <div class="form-grid">
+                  <div class="form-row">
+                    <label for="store" id="store-label">Магазин / площадка</label>
+                    <input
+                      id="store"
+                      name="store"
+                      type="text"
+                      required
+                      placeholder="Например: Farfetch, Poizon, Amazon"
+                    />
+                  </div>
+
+                  <div class="form-row">
+                    <label for="item-name" id="item-name-label">Что нужно купить</label>
+                    <input
+                      id="item-name"
+                      name="item-name"
+                      type="text"
+                      required
+                      placeholder="Например: New Balance 1906R"
+                    />
+                  </div>
+
+                  <div class="form-row">
+                    <label for="product-price" id="product-price-label">Цена товара</label>
+                    <input
+                      id="product-price"
+                      name="product-price"
+                      type="number"
+                      inputmode="decimal"
+                      min="0"
+                      step="0.01"
+                      required
+                      placeholder="Например: 399"
+                    />
+                  </div>
+
+                  <div class="form-row" id="plan-name-row" hidden>
+                    <label for="plan-name" id="plan-name-label">Тариф / период</label>
+                    <input
+                      id="plan-name"
+                      name="plan-name"
+                      type="text"
+                      placeholder="Например: Family на 12 месяцев"
+                    />
+                  </div>
+
+                  <div class="form-row form-row-wide">
+                    <label for="product-link" id="product-link-label">Ссылка на товар</label>
+                    <input
+                      id="product-link"
+                      name="product-link"
+                      type="url"
+                      required
+                      placeholder="https://..."
+                    />
+                  </div>
+                </div>
+
+                <button class="button button-secondary button-calc" type="button">
+                  Получить расчет
+                </button>
+
+                <section class="estimate-card" hidden aria-live="polite">
+                  <span class="estimate-label">Предварительный расчет</span>
+                  <strong class="estimate-total">0 ₽</strong>
+
+                  <div class="estimate-breakdown">
+                    <div>
+                      <span>Товар</span>
+                      <strong data-estimate="product">0 ₽</strong>
+                    </div>
+                    <div>
+                      <span>Выкуп и сопровождение</span>
+                      <strong data-estimate="service">0 ₽</strong>
+                    </div>
+                    <div>
+                      <span>Логистика</span>
+                      <strong data-estimate="delivery">0 ₽</strong>
+                    </div>
+                  </div>
+
+                  <p class="estimate-note">
+                    Это предварительная сумма. Финальный расчет подтверждается
+                    перед оплатой.
+                  </p>
+                </section>
+              </section>
+
+              <section class="order-step order-step-details is-locked">
+                <div class="form-step-head">
+                  <span class="step-chip">Шаг 2</span>
+                  <div>
+                    <h3>Оформите заявку</h3>
+                    <p data-step-two-copy>
+                      После расчета укажите адрес доставки и контакты, чтобы мы
+                      подготовили заявку и вернулись с подтверждением.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="details-fields" hidden>
+                  <input type="hidden" name="quote-total" id="quote-total" />
+                  <input type="hidden" name="quote-currency" id="quote-currency" />
+
+                  <div class="form-row" id="delivery-address-row">
+                    <label for="delivery-address" id="delivery-address-label">Адрес доставки</label>
+                    <textarea
+                      id="delivery-address"
+                      name="delivery-address"
+                      rows="3"
+                      placeholder="Город, улица, дом, квартира, индекс"
+                    ></textarea>
+                  </div>
+
+                  <div class="form-row" id="recipient-target-row" hidden>
+                    <label for="recipient-target" id="recipient-target-label">Аккаунт или email для активации</label>
+                    <textarea
+                      id="recipient-target"
+                      name="recipient-target"
+                      rows="3"
+                      placeholder="Email, логин, ID аккаунта или описание, куда нужно передать доступ"
+                    ></textarea>
+                  </div>
+
+                  <div class="form-row">
+                    <label for="customer-note" id="customer-note-label">Комментарий к заказу</label>
+                    <textarea
+                      id="customer-note"
+                      name="customer-note"
+                      rows="3"
+                      placeholder="Размер, цвет, дедлайн, нужен ли семейный план или другие важные детали"
+                    ></textarea>
+                  </div>
+
+                  <div class="form-grid">
+                    <div class="form-row">
+                      <label for="phone">Номер телефона</label>
+                      <input
+                        id="phone"
+                        name="phone"
+                        type="tel"
+                        required
+                        placeholder="+7 (999) 000-00-00"
+                      />
+                    </div>
+
+                    <div class="form-row">
+                      <label for="messenger-type">Основной мессенджер</label>
+                      <select id="messenger-type" name="messenger-type" required>
+                        <option value="telegram">Telegram</option>
+                        <option value="max">Max</option>
+                      </select>
+                    </div>
+                  </div>
+
+                  <div class="form-grid">
+                    <div class="form-row">
+                      <label for="messenger-contact">Контакт в мессенджере</label>
+                      <input
+                        id="messenger-contact"
+                        name="messenger-contact"
+                        type="text"
+                        required
+                        placeholder="@username или ID в Max"
+                      />
+                    </div>
+
+                    <div class="form-row">
+                      <label for="receipt-email">Email для чеков</label>
+                      <input
+                        id="receipt-email"
+                        name="receipt-email"
+                        type="email"
+                        required
+                        placeholder="billing@example.com"
+                      />
+                    </div>
+                  </div>
+
+                  <button class="button button-primary button-submit" type="submit">
+                    Отправить заявку
+                  </button>
+                </div>
+              </section>
+              <p class="form-note">
+                Для товара сначала получите расчет. Для подписки и цифрового
+                товара форма сразу откроет оформление и соберет данные для
+                активации или передачи доступа.
+              </p>
+              <p class="form-status" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p>Vvozik. Выкуп, доставка и сопровождение товаров из-за рубежа.</p>
+          <p>
+            <a href="/legal/privacy">Политика обработки данных</a> ·
+            <a href="/legal/terms">Пользовательское соглашение</a> ·
+            <a href="/legal/subscriptions">Политика отмены подписок</a>
+          </p>
+        </div>
+      </footer>
+
+      <a class="floating-cta" href="#contacts">Оформить заказ</a>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
